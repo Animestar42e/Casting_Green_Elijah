@@ -1,0 +1,7 @@
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\bin\Debug\Casting_Green_Elijah.exe.config
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\bin\Debug\Casting_Green_Elijah.exe
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\bin\Debug\Casting_Green_Elijah.pdb
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\obj\Debug\Casting_Green_Elijah.csproj.AssemblyReference.cache
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\obj\Debug\Casting_Green_Elijah.csproj.CoreCompileInputs.cache
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\obj\Debug\Casting_Green_Elijah.exe
+C:\Users\ELIJAHGREEN\source\repos\Casting_Green_Elijah\Casting_Green_Elijah\obj\Debug\Casting_Green_Elijah.pdb
